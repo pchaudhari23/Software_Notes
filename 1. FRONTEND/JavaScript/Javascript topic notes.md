@@ -9,8 +9,9 @@ Topics list:
 7. Closure
 8. Promises, async/await
 9. Event loop
-10. Debounce
-11. Throttling
+10. Collections
+11. Debounce
+12. Throttling
 
 ---
 
@@ -20,6 +21,7 @@ Topics list:
 - Data types: 1. Primitive, 2. Non primitive
 - Strict type checking: === (data type & value), Equality checking: == (only value)
 - Type coercion - Converting data types from one to other form. String, Numeric, Boolean, Object to primitive coercion. Implicit coercion & Explicit coercion/Type casting
+- Type casting - Explicit coercion
 
 ---
 

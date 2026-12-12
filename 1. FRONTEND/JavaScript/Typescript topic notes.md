@@ -12,3 +12,38 @@
 - Current version: v5.9 (Dec 2025)
 
 ---
+
+Topics list:
+
+1. Compilation process
+2. Type inference, annotation, assertion
+3. Arrays, tuples, functions
+4. any, unknown, never
+5. type vs interface
+6. union and intersection
+7. Type narrowing and guards
+8. Built in utilities
+9. Generics
+10. Access modifiers - public, private, protected
+
+---
+
+COMPILER & COMPILATION PROCESS:
+
+Compilation process: .ts file => .js file
+
+Typescript compiler:
+
+---
+
+- Type inference - Typescript understands data type automatically.
+- Type annotation - we specify the data type explicitly
+- Type assertion -
+
+---
+
+**QUESTIONS:**
+
+1. How will you migrate a project from javascript to typescript?
+2. How to setup react with typescript?
+3. How to setup node with typescript?

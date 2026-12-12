@@ -89,3 +89,18 @@ Node.js: Worker threads - provide parallel execution for CPU-heavy tasks.
 - Node also uses libuv’s thread pool for async I/O (file system, DNS, crypto), but those threads don’t run JavaScript — they just handle background work.
 
 ---
+
+BROWSER COMPONENTS:
+
+1. JavaScript engine
+2. Rendering engine/ Layout engine/ Browser engine - Parses HTML into DOM and CSS into CSSOM, calculates styles, determines layout, and handles painting and compositing. Examples: Chrome/Edge: Blink, Firefox: Gecko, Safari: Webkit.
+3. Networking - HTTP requests, DNS, caching, TLS
+4. Storage - Local storage, session storage, indexed db, cache
+
+PROCESS & THREAD:
+
+- When a program is executed, the memory and resource allocation is managed by the process and execution is done by the thread.
+- A process can have multiple threads and threads in a same process can share the resources.
+- A CPU core can execute one thread at a time. It can switch between multiple threads.
+- A browser can create multiple processes depending on the open tabs and activities in them. Each process can have multiple threads.
+- In the renderer process, one main thread can executes JS and DOM render. And then there are background threads which handle other work.
