@@ -1,8 +1,30 @@
+LONG TERM INVESTMENT:
+
+Path 01: Java + Spring boot + Oracle, Postgre
+
+Path 02: Python + Django + Oracle, Postgre
+
+---
+
+1. HTML, CSS (Only 5 CSS questions) - Grid layout, flexbox, positioning, responsive, nested selectors
+2. AWS - Only 5 scenario-based questions - 3 tier architecture, serverless architecture, Cognito authentication
+   1. How will you design and implement 3 tier architecture in AWS?
+   2. How will you design and implement a serverless application in AWS?
+   3. How will you handle storage and processing of large files in AWS?
+   4. How will you design and implement AuthN & AuthZ using AWS?
+   5. How will you monitor and troubleshoot applications in AWS?
+
+---
+
 Infrastructure As A Code - Use YAML file - Dockerfile, Kubernetes, Cloud formation, Elastic beanstalk
 
 Access locally running project in vs code through internet via port forwarding. Copy port of project in ports tab.
 
 VM - Hostname - eg: **`bdc-r9-di-207`** - along with IP, used to identify and address within network or cloud management console
+
+We can run multiple commands at once in terminal with ; separated. Eg: hardstop.sh; run.sh; startIdentity.sh; startFGServer.sh will run all 4 at once
+
+Use tab for autocomplete of command
 
 ---
 
